@@ -1,0 +1,17 @@
+{
+  "name": "dev-toolkit-api",
+  "version": "1.0.0",
+  "description": "A zero-dependency developer toolkit API with 9 utility endpoints",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node test/run.js"
+  },
+  "keywords": ["api", "toolkit", "developer", "uuid", "hash", "password", "color", "jwt"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
